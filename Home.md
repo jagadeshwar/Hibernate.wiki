@@ -1,4 +1,4 @@
-**Component Mapping:** Hibernate component represents as a group of values or properties. Component Mapping is used if the dependent object does not have a primary key. 
+**Component Mapping:** Hibernate component represents as a group of values or properties. Component Mapping is used if the dependent object does not have a primary key. For HAS-A relation we use component mapping
 
 
 
